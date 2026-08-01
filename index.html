@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechVerse — Actualités Technologie</title>
+  <meta name="description" content="TechVerse est votre source d'information sur les dernières actualités technologiques : IA, développement web, mobile, cybersécurité et plus encore.">
+  <meta name="keywords" content="technologie, IA, développement web, mobile, cybersécurité, actualités tech">
+  <meta name="author" content="TechVerse">
+  <meta property="og:title" content="TechVerse — Actualités Technologie">
+  <meta property="og:description" content="Votre source d'information sur les technologies de demain.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://techverse.example.com">
+  <meta property="og:image" content="images/og-image.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TechVerse — Actualités Technologie">
+  <meta name="twitter:description" content="Votre source d'information sur les technologies de demain.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preload" href="images/ai-placeholder.svg" as="image">
+  <link rel="preload" href="images/web-placeholder.svg" as="image">
+  <link rel="preload" href="images/mobile-placeholder.svg" as="image">
+  <link rel="preload" href="images/security-placeholder.svg" as="image">
+</head>
+<body>
+  <div class="preloader" id="preloader">
+    <div class="preloader-spinner"></div>
+  </div>
+
+  <a href="#mainContent" class="skip-link">Aller au contenu</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="TechVerse Accueil">Tech<span>Verse</span></a>
+      <div class="header-search" id="headerSearch">
+        <input type="search" id="searchInput" placeholder="Rechercher un article..." aria-label="Rechercher un article">
+        <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <button class="search-clear" id="searchClear" aria-label="Effacer la recherche" type="button">&times;</button>
+      </div>
+      <nav class="main-nav" id="mainNav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="#accueil" class="active">Accueil</a></li>
+          <li><a href="#articles">Articles</a></li>
+          <li><a href="#tendances">Tendances</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Changer de thème" type="button">
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false" type="button">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <nav class="breadcrumbs" aria-label="Fil d'Ariane">
+      <div class="container">
+        <ol>
+          <li><a href="#accueil">Accueil</a></li>
+          <li id="breadcrumbCurrent">Articles</li>
+        </ol>
+      </div>
+    </nav>
+
+    <section class="hero" id="accueil">
+      <div class="container hero-content">
+        <span class="hero-badge">Article en vedette</span>
+        <h1>L'avenir de l'intelligence artificielle en 2026</h1>
+        <p>Les modèles de nouvelle génération redéfinissent les secteurs industriels, de la santé à la finance. Découvrez les tendances qui façonnent notre avenir numérique.</p>
+        <div class="hero-meta">
+          <span class="reading-time" data-reading-time="5">5 min de lecture</span>
+          <span class="hero-author">Par Marie Dubois</span>
+        </div>
+        <div class="hero-actions">
+          <a href="#articles" class="btn btn-primary">Lire l'article</a>
+          <button class="btn btn-outline share-btn" data-share-url="https://techverse.example.com" data-share-title="L'avenir de l'intelligence artificielle en 2026">Partager</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="articles-section" id="articles">
+      <div class="container">
+        <div class="section-header">
+          <h2>Dernières actualités</h2>
+          <div class="filter-buttons" id="filterButtons">
+            <button class="filter-btn active" data-filter="all">Tout</button>
+            <button class="filter-btn" data-filter="ai">IA</button>
+            <button class="filter-btn" data-filter="web">Web</button>
+            <button class="filter-btn" data-filter="mobile">Mobile</button>
+            <button class="filter-btn" data-filter="securite">Sécurité</button>
+          </div>
+        </div>
+        <div class="articles-grid" id="articlesGrid">
+          <article class="article-card" data-category="ai" data-title="Les LLM open source surpassent les modèles propriétaires">
+            <div class="card-image skeleton-img">
+              <img src="images/ai-placeholder.svg" alt="Intelligence artificielle" loading="lazy">
+            </div>
+            <div class="card-body">
+              <span class="card-tag" data-tag="ai">IA</span>
+              <h3>Les LLM open source surpassent les modèles propriétaires</h3>
+              <p>Les derniers modèles open source atteignent des performances comparables aux solutions commerciales, bouleversant le paysage de l'IA.</p>
+              <div class="card-meta">
+                <span class="author">Par Marie Dubois</span>
+                <span class="date">31 juillet 2026</span>
+                <span class="reading-time" data-reading-time="4">4 min</span>
+              </div>
+              <div class="card-actions">
+                <button class="btn btn-sm btn-primary read-more" data-article-id="1">Lire la suite</button>
+                <button class="btn btn-sm btn-outline share-btn" data-share-url="https://techverse.example.com/llm-open-source" data-share-title="Les LLM open source surpassent les modèles propriétaires">Partager</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="article-card" data-category="web" data-title="CSS Container Queries : le changement de paradigme du responsive">
+            <div class="card-image skeleton-img">
+              <img src="images/web-placeholder.svg" alt="Développement web" loading="lazy">
+            </div>
+            <div class="card-body">
+              <span class="card-tag" data-tag="web">Web</span>
+              <h3>CSS Container Queries : le changement de paradigme du responsive</h3>
+              <p>Les conteneurs queries transforment la manière dont les développeurs construisent des interfaces adaptatives et modulaires.</p>
+              <div class="card-meta">
+                <span class="author">Par Jean Morel</span>
+                <span class="date">29 juillet 2026</span>
+                <span class="reading-time" data-reading-time="3">3 min</span>
+              </div>
+              <div class="card-actions">
+                <button class="btn btn-sm btn-primary read-more" data-article-id="2">Lire la suite</button>
+                <button class="btn btn-sm btn-outline share-btn" data-share-url="https://techverse.example.com/css-container-queries" data-share-title="CSS Container Queries : le changement de paradigme du responsive">Partager</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="article-card" data-category="mobile" data-title="Flutter 4.0 arrive avec le support natif de l'IA embarquée">
+            <div class="card-image skeleton-img">
+              <img src="images/mobile-placeholder.svg" alt="Développement mobile" loading="lazy">
+            </div>
+            <div class="card-body">
+              <span class="card-tag" data-tag="mobile">Mobile</span>
+              <h3>Flutter 4.0 arrive avec le support natif de l'IA embarquée</h3>
+              <p>La nouvelle version du framework Google intègre des outils pour le machine learning directement sur les appareils mobiles.</p>
+              <div class="card-meta">
+                <span class="author">Par Sophie Laurent</span>
+                <span class="date">27 juillet 2026</span>
+                <span class="reading-time" data-reading-time="6">6 min</span>
+              </div>
+              <div class="card-actions">
+                <button class="btn btn-sm btn-primary read-more" data-article-id="3">Lire la suite</button>
+                <button class="btn btn-sm btn-outline share-btn" data-share-url="https://techverse.example.com/flutter-4" data-share-title="Flutter 4.0 arrive avec le support natif de l'IA embarquée">Partager</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="article-card" data-category="securite" data-title="Zero Trust Architecture : les entreprises adoptent en masse">
+            <div class="card-image skeleton-img">
+              <img src="images/security-placeholder.svg" alt="Cybersécurité" loading="lazy">
+            </div>
+            <div class="card-body">
+              <span class="card-tag" data-tag="securite">Sécurité</span>
+              <h3>Zero Trust Architecture : les entreprises adoptent en masse</h3>
+              <p>Plus de 60% des grandes entreprises ont adopté une stratégie Zero Trust en 2026, selon une étude récente.</p>
+              <div class="card-meta">
+                <span class="author">Par Pierre Bernard</span>
+                <span class="date">25 juillet 2026</span>
+                <span class="reading-time" data-reading-time="5">5 min</span>
+              </div>
+              <div class="card-actions">
+                <button class="btn btn-sm btn-primary read-more" data-article-id="4">Lire la suite</button>
+                <button class="btn btn-sm btn-outline share-btn" data-share-url="https://techverse.example.com/zero-trust" data-share-title="Zero Trust Architecture : les entreprises adoptent en masse">Partager</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="article-card" data-category="ai" data-title="L'IA générative transforme l'industrie créative">
+            <div class="card-image skeleton-img">
+              <img src="images/ai-placeholder.svg" alt="IA générative" loading="lazy">
+            </div>
+            <div class="card-body">
+              <span class="card-tag" data-tag="ai">IA</span>
+              <h3>L'IA générative transforme l'industrie créative</h3>
+              <p>Des outils d'IA générative révolutionnent la conception graphique, la musique et la production vidéo professionnelle.</p>
+              <div class="card-meta">
+                <span class="author">Par Claire Fontaine</span>
+                <span class="date">23 juillet 2026</span>
+                <span class="reading-time" data-reading-time="4">4 min</span>
+              </div>
+              <div class="card-actions">
+                <button class="btn btn-sm btn-primary read-more" data-article-id="5">Lire la suite</button>
+                <button class="btn btn-sm btn-outline share-btn" data-share-url="https://techverse.example.com/ia-creative" data-share-title="L'IA générative transforme l'industrie créative">Partager</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="article-card" data-category="web" data-title="WebAssembly 3.0 : des performances proches du natif">
+            <div class="card-image skeleton-img">
+              <img src="images/web-placeholder.svg" alt="WebAssembly" loading="lazy">
+            </div>
+            <div class="card-body">
+              <span class="card-tag" data-tag="web">Web</span>
+              <h3>WebAssembly 3.0 : des performances proches du natif</h3>
+              <p>La nouvelle spécification Wasm ouvre la porte à des applications web encore plus puissantes et rapides.</p>
+              <div class="card-meta">
+                <span class="author">Par Thomas Renard</span>
+                <span class="date">21 juillet 2026</span>
+                <span class="reading-time" data-reading-time="3">3 min</span>
+              </div>
+              <div class="card-actions">
+                <button class="btn btn-sm btn-primary read-more" data-article-id="6">Lire la suite</button>
+                <button class="btn btn-sm btn-outline share-btn" data-share-url="https://techverse.example.com/wasm-3" data-share-title="WebAssembly 3.0 : des performances proches du natif">Partager</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="pagination" id="pagination">
+          <button class="page-btn" id="prevPage" aria-label="Page précédente" disabled>&laquo; Précédent</button>
+          <span class="page-info" id="pageInfo">Page 1 sur 1</span>
+          <button class="page-btn" id="nextPage" aria-label="Page suivante" disabled>Suivant &raquo;</button>
+        </div>
+
+        <div class="no-results" id="noResults" style="display:none;">
+          <p>Aucun article ne correspond à votre recherche.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="trending-section" id="tendances">
+      <div class="container">
+        <h2>Tendances</h2>
+        <div class="trending-layout">
+          <div class="trending-main">
+            <div class="trending-card featured" data-article-id="7">
+              <span class="trending-rank">1</span>
+              <div class="trending-content">
+                <h3>Quantum Computing : les avancées de 2026</h3>
+                <p>Les ordinateurs quantiques atteignent de nouveaux records de qubits stables, rapprochant la réalité commerciale.</p>
+                <span class="reading-time" data-reading-time="7">7 min de lecture</span>
+              </div>
+            </div>
+            <div class="trending-card" data-article-id="8">
+              <span class="trending-rank">2</span>
+              <div class="trending-content">
+                <h3>Edge Computing : le traitement des données à la source</h3>
+                <p>L'edge computing réduit la latence et améliore la confidentialité des données dans les applications IoT.</p>
+                <span class="reading-time" data-reading-time="4">4 min de lecture</span>
+              </div>
+            </div>
+            <div class="trending-card" data-article-id="9">
+              <span class="trending-rank">3</span>
+              <div class="trending-content">
+                <h3>Rust dépasse C++ dans les systèmes embarqués</h3>
+                <p>Le langage Rust gagne du terrain dans l'embarqué grâce à sa sécurité mémoire et ses performances.</p>
+                <span class="reading-time" data-reading-time="5">5 min de lecture</span>
+              </div>
+            </div>
+          </div>
+          <aside class="sidebar">
+            <div class="sidebar-widget">
+              <h3>Catégories</h3>
+              <ul class="category-list">
+                <li><a href="#" data-filter="ai">Intelligence Artificielle</a><span>12</span></li>
+                <li><a href="#" data-filter="web">Développement Web</a><span>8</span></li>
+                <li><a href="#" data-filter="mobile">Mobile</a><span>6</span></li>
+                <li><a href="#" data-filter="securite">Cybersécurité</a><span>10</span></li>
+                <li><a href="#">Hardware</a><span>5</span></li>
+                <li><a href="#">Cloud</a><span>7</span></li>
+              </ul>
+            </div>
+            <div class="sidebar-widget">
+              <h3>Tags populaires</h3>
+              <div class="tag-cloud">
+                <a href="#" class="tag" data-tag="ai">#IA</a>
+                <a href="#" class="tag" data-tag="web">#Web</a>
+                <a href="#" class="tag" data-tag="mobile">#Mobile</a>
+                <a href="#" class="tag" data-tag="securite">#Sécurité</a>
+                <a href="#" class="tag" data-tag="rust">#Rust</a>
+                <a href="#" class="tag" data-tag="quantum">#Quantum</a>
+                <a href="#" class="tag" data-tag="flutter">#Flutter</a>
+                <a href="#" class="tag" data-tag="wasm">#Wasm</a>
+                <a href="#" class="tag" data-tag="edge">#Edge</a>
+                <a href="#" class="tag" data-tag="open-source">#Open Source</a>
+              </div>
+            </div>
+            <div class="sidebar-widget">
+              <h3>Articles récents</h3>
+              <ul class="recent-posts">
+                <li><a href="#" class="recent-post-link">Les LLM open source en 2026</a><span class="recent-date">31 juil.</span></li>
+                <li><a href="#" class="recent-post-link">CSS Container Queries</a><span class="recent-date">29 juil.</span></li>
+                <li><a href="#" class="recent-post-link">Flutter 4.0 et l'IA embarquée</a><span class="recent-date">27 juil.</span></li>
+                <li><a href="#" class="recent-post-link">Zero Trust en entreprise</a><span class="recent-date">25 juil.</span></li>
+                <li><a href="#" class="recent-post-link">IA générative et créativité</a><span class="recent-date">23 juil.</span></li>
+              </ul>
+            </div>
+            <div class="sidebar-widget">
+              <h3>Newsletter</h3>
+              <p>Recevez les dernières actualités tech chaque vendredi.</p>
+              <form id="newsletterForm" novalidate>
+                <input type="email" placeholder="Votre adresse email" required aria-label="Adresse email">
+                <button type="submit" class="btn btn-primary">S'inscrire</button>
+              </form>
+              <div class="form-message" id="formMessage"></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="article-modal" id="articleModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Fermer" type="button">&times;</button>
+      <div class="modal-body" id="modalBody">
+      </div>
+    </div>
+  </div>
+
+  <button class="back-to-top" id="backToTop" aria-label="Retour en haut" type="button">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <div class="cookie-banner" id="cookieBanner">
+    <div class="container cookie-inner">
+      <p>Nous utilisons des cookies pour améliorer votre expérience. En continuant, vous acceptez notre politique.</p>
+      <div class="cookie-actions">
+        <button class="btn btn-sm btn-primary" id="cookieAccept" type="button">Accepter</button>
+        <button class="btn btn-sm btn-outline" id="cookieDecline" type="button">Refuser</button>
+      </div>
+    </div>
+  </div>
+
+  <footer id="contact">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">Tech<span>Verse</span></a>
+        <p>Votre source d'information sur les technologies de demain.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Twitter" class="social-link">𝕏</a>
+          <a href="#" aria-label="GitHub" class="social-link">GH</a>
+          <a href="#" aria-label="LinkedIn" class="social-link">in</a>
+          <a href="#" aria-label="YouTube" class="social-link">▶</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#articles">Articles</a></li>
+            <li><a href="#tendances">Tendances</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Catégories</h4>
+          <ul>
+            <li><a href="#" data-filter="ai">Intelligence Artificielle</a></li>
+            <li><a href="#" data-filter="web">Développement Web</a></li>
+            <li><a href="#" data-filter="mobile">Mobile</a></li>
+            <li><a href="#" data-filter="securite">Cybersécurité</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>À propos</h4>
+          <ul>
+            <li><a href="#">Notre équipe</a></li>
+            <li><a href="#">Mentions légales</a></li>
+            <li><a href="#">Politique de confidentialité</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 TechVerse. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
